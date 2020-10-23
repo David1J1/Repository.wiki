@@ -17,5 +17,12 @@ Investing in inlarging the numbers of cores one processor have is way more cheap
 Even though part of program is blocked or does not work for some reason, it still can be executed thanks to multithreading. This can be also be acived in case an operation requires a lot of time in order to performed. For example a multithreading based web browser can use one thred for getting cntact information and different one for uploading a photo at the same time. 
 
 ### Economy
-It 
-Even though multithreading looks like an amazing cocnept it still can have some things that can be considered as disadvantages or risks.
+It is way more economical to use threads that are going to share and divide the same process resources. 
+
+Even though multithreading looks like an amazing cocnept it still can have some things that can be considered as disadvantages or risks. Some of the weaknesses that can occur due multithreading are safety issues and performance issues. 
+
+### Safety issues
+If program does not posses a well designed synchronization program can be executed incorectly or it may not be executed at all. This happends because couple of threads are using the same memory which is allocated to the one process.
+
+### Performance issues
+Despite fact that multithreading is not time-wasting process it still can hurt and lessen the performance effeciency. This happends when threads are switching and rescheduling. 
