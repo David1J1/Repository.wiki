@@ -5,3 +5,5 @@ The topic and the term to introduce in this assignment will be  multi-threading.
 
 ##Introduction
 As time becomes more valuable to us as human beings, we tend to make all around us more efficient in every possible way.  One of the ways we found extremely beneficial is completing several tasks at the same time. The same way we push ourselves to be more efficient, we also try to make everything around us more useful. Therefore, we made computers; machines that are so important as time goes by. One of the features that is possessed by computers is the capability of completing multiple tasks at the same time, which is called multi-threading. The more scientific definition according to Oxford Languages, multi-threading is a concept where multiple processors are using same set of code at various phases of execution.  
+
+##Methodlogy
