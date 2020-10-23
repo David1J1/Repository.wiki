@@ -26,3 +26,14 @@ If program does not posses a well designed synchronization program can be execut
 
 ### Performance issues
 Despite fact that multithreading is not time-wasting process it still can hurt and lessen the performance effeciency. This happends when threads are switching and rescheduling. 
+
+## Resaults
+
+## Conclusion
+All in all even though we can find some weaknesses in multithreading concept it still brings way more better, useful and beneficial things. It makes our life and obligations easier to complete.
+
+## Future work
+As our time becomes even more valuable multithreading can be expanded and taken to another level in terms of capability of completing even more processes and actions at the same time. Some of the disadvantages can be solved as well or even turned into strenghts.
+
+## References 
+
