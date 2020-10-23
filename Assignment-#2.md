@@ -13,7 +13,7 @@ As time becomes more valuable to us as human beings, we tend to make all around 
 As it was mentioned at the very beginning, firstly, we will try to talk and present some of the basic characteristics of multi-threading concept.
 There are plethora of features and advantages that multithreading brings with itself. Because of those features multithreading is considered extremaly useful and it is practiced basically everywhere. Some of those advantages are usage of several processors, modularity, ability to handle async requests and better UI respnses.
 
-### usage of several processors
+### Usage of several processors
 Investing in inlarging the numbers of cores one processor have is way more cheaper and beneficial than speeding up the processor's clock. Therefore, everyone is tending to increase number of cores. In order for us to yield the fruits of multi-core idea our applications must apply multi-threading cocncept
 
 ### Responsiveness
