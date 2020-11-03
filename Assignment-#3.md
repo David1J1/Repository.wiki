@@ -34,3 +34,24 @@ First step is to create tables, then create fields and finally fill them with da
 After we make all the tables we need and fill them with data we should create relationships among tabels.
 
 [![Screenshot-265.png](https://i.postimg.cc/7hXWLmrx/Screenshot-265.png)](https://postimg.cc/H8c2Z0LK)
+
+Finally, in order to make our database useful we can use querries. Querrie represents the approach for requiring infromation from certain database. For instance, in our example we can search for articles that can be found specific store. 
+
+[![Screenshot-266.png](https://i.postimg.cc/ZKbqDRf3/Screenshot-266.png)](https://postimg.cc/F16mY9Xs)
+
+We can also make querries by actually typing the SQL code.
+
+[![Screenshot-267.png](https://i.postimg.cc/W1Kb37s6/Screenshot-267.png)](https://postimg.cc/0zYqXDMb)
+
+## Results
+We have succesfully created database as well as querries that can give us certain inromation.
+
+## Conclusion
+In brief, our database is created and it can be used properly alongside querries that can single out information based on the argumets that we determine.
+
+##Future work
+Our database can be upgraded with features such as number of articles left or we can make another database.
+
+## References
+https://www.oracle.com/database/what-is-database.html
+
