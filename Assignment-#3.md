@@ -6,4 +6,4 @@ In the assignment number 3 we are going to introduce a term known as database an
 ## Introduction
 As the computer and tecnology world evolved, the amount of information used has rapidly increased. Those information and datas had to be organized and stored somewhere where it can be readable and easily accessable.  Database was a perfect structure that could have have all those features. Database represents the collection of interconnected data which are organized in tables. The data can be represented in various types such as textual, numeric, images, audio and video clips.
 
-![](https://www.cbronline.com/wp-content/uploads/2016/06/database.jpeg)
+![](https://lh3.googleusercontent.com/proxy/Cew9GLQ2njQi1rmD0ctAlJ8RU3zYGSl9OxWdrzP7cuMcR4rlXhiuPTdhAVZkI3gfnz6Vjdmno2HW-qGg5g9xQWfAjwNJCjluqoIpGU_fwhPQGiWF1b1mqtGBnlYt5dq-Jq5FI-gaYZVrohQG7z4Zabb0kyyMflbye1MagnDQ_VM)
