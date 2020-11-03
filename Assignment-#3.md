@@ -26,6 +26,11 @@ Data base creation
 ## Methodology
 
 First things first, when we are crating a database we have to understand the topic that is requested from us. Moreover we have to understand the real life relations between the objects we are going to import in our database. Once we completely inderstood that we are ready to creat our data base. 
-First step is to create tables and fill them with data.
+First step is to create tables, then create fields and finally fill them with data.
 
 [![Screenshot-264.png](https://i.postimg.cc/sXQ8wpWm/Screenshot-264.png)](https://postimg.cc/DJhBz4B4)
+
+
+After we make all the tables we need and fill them with data we should create relationships among tabels.
+
+[![Screenshot-265.png](https://i.postimg.cc/7hXWLmrx/Screenshot-265.png)](https://postimg.cc/H8c2Z0LK)
