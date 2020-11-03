@@ -28,4 +28,4 @@ Data base creation
 First things first, when we are crating a database we have to understand the topic that is requested from us. Moreover we have to understand the real life relations between the objects we are going to import in our database. Once we completely inderstood that we are ready to creat our data base. 
 First step is to create tables and fill them with data.
 
-![](C:\Users\Lenovo L430\Pictures\Screenshots\Screenshot(264))
+[![Screenshot-264.png](https://i.postimg.cc/sXQ8wpWm/Screenshot-264.png)](https://postimg.cc/DJhBz4B4)
