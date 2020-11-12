@@ -185,7 +185,18 @@ Chapter 13 – Registers
 -	Data Bus, Bus interconnection, …
 
 
+# Results
+As far as we can see, we have gathered a lot of knowladge. Moreover we became capable of understanding computers and over all technology even more thanks to this course and its program.
 
+# Conclusion
+All the information we were able to access throughout the duration of semester helped us build basic understanding of the field that we will pursue degree in in our future.
+
+# Future work
+Thanks to the terms and knowladge we have acquired we will be able to understand other topcis related to this one way more easier.
+
+# References
+- Brightspace, Intro to CIS, Chapter 1-13
+-
 
 
 
