@@ -5,4 +5,188 @@ Throughout course named Introduction to Computer Informations Systems we have co
 #Introduction
 Even though this semester was short because of global pandemic COVID-19, we successfully acquired great amount of knowledge in this field of study. Therefore, we will present what we have learnt during past three months.
 
+##Prooblem statement
+I have learnt nothing for past 3 month and I have wasted my time from 12 to 12 50 every single mondey wednesday and friday.
+
 # Methodlogy
+
+Chapter 1 – Intro to Technology
+
+-	Basic computer concepts
+
+-	Methods for input, output, memory, and storage
+
+-	Digital security and safety risks and precautions
+
+-	IT applications on society
+
+
+Chapter 2 – Connecting and Communicating Online 
+
+-	Evolution of Internet 
+
+-	World Wide Web
+
+-	Different Types of websites and media
+
+-	Services available on the Internet
+
+-	Netiquette
+
+
+Chapter 3 – Computers and Mobile Devices
+
+-	Characteristics of purchasing guidelines for majority of the types of electronical devices.
+
+-	Handheld computers, servers, supercomputers, point-of-sale terminals, ATMs, self-service kiosks, …
+
+-	Ports and connections
+
+-	Ways to protect hardware
+
+-	Health concerns of using technology and preventative measures
+
+
+
+Chapter 4 – Programs and Apps 
+
+-	Programs and apps available for computers and portable devices
+
+-	Role of an operating system (OS) and different ways software is distributed
+
+-	Feature of a variety of applications
+
+-	Communications applications
+
+-	Security tools and file and disk management tools
+
+
+Chapter 5 – Digital Safety and Security
+
+-	Broad options of digital security risks 
+
+-	Cybercrime and cybercriminals
+
+-	Risks and safeguards associated with Internet and network attacks, …
+
+-	Various backup strategies and methods of securing wireless communications
+
+-	Ethical issues in society and ways to protect personal information
+
+
+Chapter 6 – Computing Components 
+
+-	Components inside computers and mobile devices
+
+-	Types of processors, steps in a machine cycle, processor cooling methods
+
+-	Pros and cons of cloud computing
+
+-	Different types of memory
+
+-	Adapters, buses, power supplies and batteries 
+
+-	Ways to care for computers and portable devices
+
+
+
+
+
+
+
+
+Chapter 7 – Input and Output
+
+-	Methods for input and output
+
+-	External accessories for a computer
+
+-	Different types of keyboards
+
+-	Different types of pointing devices; i.e. Mouse
+
+-	Variety of Optical Recognition
+
+
+Chapter 8 – Digital Storage
+
+-	Storage Options
+
+-	Storage capacity and access times
+
+-	Characteristics of hard disks, SSDs, external hard drives and RAID
+
+-	Portable flash memory storage
+
+-	Pros about using cloud storage
+
+-	Specifications of optical discs
+
+-	Enterprise storage options
+
+-	NFC chips and tags, smart cards, magnetic stripe cards, …
+
+
+Chapter 9 – Operating Systems 
+
+-	Functions common to majority of OS 
+
+-	Variety of desktop OS, server OS, and mobile devices OS
+
+
+Chapter 10 – Communicating Digital Content
+
+-	Networks and communication technologies
+
+-	Types of network architectures and standards and protocols
+
+-	Communications software
+
+Chapter 11 – Building 
+
+-	Hierarchy of data, ways to validate it, pros and cons of databases vs file processing approach, and characteristics of database management systems.
+
+-	Programming languages and application development tools
+
+-	Web development tools
+
+-	System development phases and guidelines for system development
+
+
+Chapter 12 – Number System
+
+-	Base
+-	Binary number system, binary point
+-	Bit
+-	Decimal number system
+-	Division-Remainder technique
+-	Fractional numbers 
+-	Hexadecimal number system 
+-	Memory dump
+-	Non-positional number system
+-	Octal number system
+-	Positional number system
+
+
+Chapter 13 – Registers
+
+-	Components affecting speed
+
+-	Registers function, size and user’s accessible
+
+-	Different of types of registers
+
+-	System or Internal clock, overclocking and underclocking
+
+-	Cache function, operation, multi-levels and other types
+
+-	Memory hierarchy, access time and virtual RAM
+
+-	Data Bus, Bus interconnection, …
+
+
+
+
+
+
+
