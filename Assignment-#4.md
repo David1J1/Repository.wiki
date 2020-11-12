@@ -3,3 +3,6 @@ Throughout course named Introduction to Computer Informations Systems we have co
 ![](https://stockton.edu/business/images/csis-banner.jpg)
 
 #Introduction
+Even though this semester was short because of global pandemic COVID-19, we successfully acquired great amount of knowledge in this field of study. Therefore, we will present what we have learnt during past three months.
+
+# Methodlogy
