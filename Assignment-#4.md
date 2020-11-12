@@ -12,9 +12,9 @@ I have learnt nothing for past 3 month and I have wasted my time from 12 to 12 5
 
 Chapter 1 – Intro to Technology
 
--	Basic computer concepts
+*	Basic computer concepts
 
--	Methods for input, output, memory, and storage
+*	Methods for input, output, memory, and storage
 
 -	Digital security and safety risks and precautions
 
@@ -198,6 +198,7 @@ Thanks to the terms and knowladge we have acquired we will be able to understand
 - Brightspace, Intro to CIS, Chapter 1-13
 - https://github.com/David1J1/Repository/tree/master/Assignment%234
 - https://github.com/David1J1/Repository/tree/master/Assignment%234/Documentation
+- https://github.com/David1J1/Repository/tree/master/Assignment%234/Source
 
 
 
